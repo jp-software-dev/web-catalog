@@ -25,6 +25,20 @@ A production-ready website template for automotive workshops and parts suppliers
 - **Performance** — lazy-loaded images, hashed and minified assets, ~80 KB transferred on first load (excluding the background video).
 - **Single source of truth** — contact details, hours, social links and branding live in one file; the whole UI and the SEO metadata read from it.
 
+## 📄 Pages
+
+| Route | Page | What it shows |
+| --- | --- | --- |
+| `/` | Home | Hero with background video, featured brands that open the catalog already filtered, workshop highlights and the FAQ accordion. |
+| `/catalogo` | Catalog | The searchable, filterable parts list with a WhatsApp quote button on every item. |
+| `/servicios` | Services | Service packages and the four-step "how we work" process. |
+| `/nosotros` | About | The workshop's story, experience and values. |
+| `/resenas` | Reviews | Customer testimonials and overall rating (clearly labelled as example content). |
+| `/ubicacion` | Location | Embedded map, opening hours and contact details. |
+| any other | 404 | Styled not-found page served with a real `404` status. |
+
+A floating WhatsApp button stays visible on every page.
+
 ## 🛠 Tech Stack
 
 | Layer | Technology |
@@ -78,6 +92,13 @@ src/
 └── main.tsx        # App entry point
 public/             # favicon, robots.txt, sitemap.xml, .htaccess
 ```
+
+## ☁️ Deployment
+
+- **Vercel:** import the repository and deploy with the defaults (`npm run build`, output `dist/`). `vercel.json` rewrites each section route to `index.html` so direct visits to `/catalogo` or `/servicios` work, while unknown routes still return `404`.
+- **Apache / WAMP:** upload the contents of `dist/`. `public/.htaccess` (copied into the build) does the same route mapping and serves the custom 404 page.
+
+Before going live, update the production domain in `src/data/business.ts`, `index.html`, `public/sitemap.xml` and `public/robots.txt`.
 
 ## 🗺 Roadmap
 
