@@ -5,7 +5,7 @@ export const business = {
   name: 'Refacciones',
   tagline: 'Catálogo y Taller Especializado',
   description: 'Taller y refaccionaria especializada en transmisiones automáticas y direcciones hidráulicas.',
-  siteUrl: 'https://www.ejemplo.com',
+  siteUrl: 'https://web-catalog-alpha.vercel.app',
 
   phoneDisplay: '(000) 000 0000',
   phoneE164: '+520000000000',
