@@ -8,9 +8,9 @@
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Dark Gold](https://img.shields.io/badge/Theme-Dark_Gold-FFD700?style=for-the-badge)
 
-**Live demo:** [web-catalog-alpha.vercel.app](https://web-catalog-alpha.vercel.app)
-
 A production-ready website template for automotive workshops and parts suppliers: a filterable parts catalog, service pages and location info, with every quote request routed straight to WhatsApp. Built as a fast single-page app with a premium *dark-gold* visual identity, and designed so a new business can be launched by editing two data files.
+
+**Live demo:** [web-catalog-alpha.vercel.app](https://web-catalog-alpha.vercel.app)
 
 > All business data in this repository (phone, email, address, reviews) is placeholder content.
 
@@ -99,6 +99,13 @@ public/             # favicon, robots.txt, sitemap.xml, .htaccess
 - **Apache / WAMP:** upload the contents of `dist/`. `public/.htaccess` (copied into the build) does the same route mapping and serves the custom 404 page.
 
 Before going live, update the production domain in `src/data/business.ts`, `index.html`, `public/sitemap.xml` and `public/robots.txt`.
+
+## Branches
+
+| Branch | Purpose |
+| --- | --- |
+| `main` | Default branch and production. |
+| `development` | Day-to-day work; merge into `main` to publish. |
 
 ## 🗺 Roadmap
 
