@@ -1,5 +1,5 @@
 // Datos del negocio: única fuente de verdad para contacto, redes y SEO.
-// Todos los valores son genéricos (de ejemplo). Reemplázalos con los reales antes de publicar.
+// El teléfono y WhatsApp son reales; el resto es de ejemplo y debe reemplazarse antes de usar el sitio comercialmente.
 
 export const business = {
   name: 'Refacciones',
@@ -7,9 +7,9 @@ export const business = {
   description: 'Taller y refaccionaria especializada en transmisiones automáticas y direcciones hidráulicas.',
   siteUrl: 'https://web-catalog-alpha.vercel.app',
 
-  phoneDisplay: '(000) 000 0000',
-  phoneE164: '+520000000000',
-  whatsappNumber: '520000000000',
+  phoneDisplay: '729 836 9274',
+  phoneE164: '+527298369274',
+  whatsappNumber: '527298369274',
   email: 'contacto@ejemplo.com',
 
   address: {

@@ -12,7 +12,7 @@ A production-ready website template for automotive workshops and parts suppliers
 
 **Live demo:** [web-catalog-alpha.vercel.app](https://web-catalog-alpha.vercel.app)
 
-> All business data in this repository (phone, email, address, reviews) is placeholder content.
+> The phone / WhatsApp number is real; the email, address, social links and reviews are placeholder content.
 
 ## ✨ Features
 
