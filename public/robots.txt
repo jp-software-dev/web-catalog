@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Reemplaza el dominio de ejemplo con el real
-Sitemap: https://www.ejemplo.com/sitemap.xml
+Sitemap: https://web-catalog-alpha.vercel.app/sitemap.xml
