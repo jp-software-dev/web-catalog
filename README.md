@@ -1,4 +1,4 @@
-# Refacciones — Web Catalog & Digital Presence
+# Refacciones — Catálogo web y presencia digital
 
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
@@ -6,52 +6,52 @@
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Dark Gold](https://img.shields.io/badge/Theme-Dark_Gold-FFD700?style=for-the-badge)
+![Dark Gold](https://img.shields.io/badge/Tema-Oro_oscuro-FFD700?style=for-the-badge)
 
-A production-ready website template for automotive workshops and parts suppliers: a filterable parts catalog, service pages and location info, with every quote request routed straight to WhatsApp. Built as a fast single-page app with a premium *dark-gold* visual identity, and designed so a new business can be launched by editing two data files.
+Plantilla de sitio web lista para producción, pensada para talleres automotrices y refaccionarias: catálogo de refacciones con filtros, páginas de servicios e información de ubicación, con cada solicitud de cotización enviada directamente a WhatsApp. Es una aplicación de una sola página, rápida, con una identidad visual *oro oscuro* y diseñada para que un negocio nuevo pueda lanzarse editando dos archivos de datos.
 
-**Live demo:** [web-catalog-alpha.vercel.app](https://web-catalog-alpha.vercel.app)
+**Demo en vivo:** [web-catalog-alpha.vercel.app](https://web-catalog-alpha.vercel.app)
 
-> The phone / WhatsApp number is real; the email, address, social links and reviews are placeholder content.
+> El número de teléfono / WhatsApp es real; el correo, la dirección, las redes sociales y las reseñas son contenido de ejemplo.
 
-## ✨ Features
+## ✨ Características
 
-- **Parts catalog** — 100 sample parts with instant text search (accent-insensitive, multi-word: `bomba nissan`), combinable multi-select filters (brand, year range, part type), price sorting and a one-click WhatsApp quote per item with a pre-filled message.
-- **Shareable filtered views** — brand filters live in the URL (`/catalogo?marca=Nissan`); the featured brands on the home page link straight to them.
-- **Content sections** — FAQ accordion on the home page and a four-step "how we work" process on the services page.
-- **Real URLs per section** — `/catalogo`, `/servicios`, `/nosotros`, `/resenas`, `/ubicacion`, powered by React Router. Unknown routes return a real `404` status with a styled, `noindex` not-found page.
-- **SEO ready** — per-page title, description, canonical URL and Open Graph tags; `LocalBusiness` JSON-LD structured data; `sitemap.xml` and `robots.txt`.
-- **Accessible** — one `h1` per page, labelled icons and menus, keyboard skip link, `aria-expanded` on toggles.
-- **Performance** — lazy-loaded images, hashed and minified assets, ~80 KB transferred on first load (excluding the background video).
-- **Single source of truth** — contact details, hours, social links and branding live in one file; the whole UI and the SEO metadata read from it.
+- **Catálogo de refacciones:** 100 piezas de muestra con búsqueda instantánea (ignora acentos y admite varias palabras: `bomba nissan`), filtros de selección múltiple combinables (marca, rango de años y tipo de pieza), orden por precio y cotización por WhatsApp en un clic, con el mensaje ya redactado.
+- **Vistas filtradas compartibles:** los filtros de marca quedan en la URL (`/catalogo?marca=Nissan`); las marcas destacadas del inicio enlazan directo a ellas.
+- **Secciones de contenido:** acordeón de preguntas frecuentes en el inicio y un proceso "cómo trabajamos" de cuatro pasos en la página de servicios.
+- **URL real por sección:** `/catalogo`, `/servicios`, `/nosotros`, `/resenas` y `/ubicacion`, con React Router. Las rutas desconocidas devuelven un estado `404` real con una página propia marcada como `noindex`.
+- **Preparado para SEO:** título, descripción, URL canónica y etiquetas Open Graph por página; datos estructurados JSON-LD `LocalBusiness`; `sitemap.xml` y `robots.txt`.
+- **Accesibilidad:** un `h1` por página, iconos y menús etiquetados, enlace para saltar al contenido y `aria-expanded` en los controles desplegables.
+- **Rendimiento:** imágenes con carga diferida, archivos minificados con hash y unos 80 KB transferidos en la primera carga (sin contar el video de fondo).
+- **Una sola fuente de datos:** contacto, horarios, redes sociales y marca viven en un archivo; toda la interfaz y los metadatos SEO leen de él.
 
-## 📄 Pages
+## 📄 Páginas
 
-| Route | Page | What it shows |
+| Ruta | Página | Qué muestra |
 | --- | --- | --- |
-| `/` | Home | Hero with background video, featured brands that open the catalog already filtered, workshop highlights and the FAQ accordion. |
-| `/catalogo` | Catalog | The searchable, filterable parts list with a WhatsApp quote button on every item. |
-| `/servicios` | Services | Service packages and the four-step "how we work" process. |
-| `/nosotros` | About | The workshop's story, experience and values. |
-| `/resenas` | Reviews | Customer testimonials and overall rating (clearly labelled as example content). |
-| `/ubicacion` | Location | Embedded map, opening hours and contact details. |
-| any other | 404 | Styled not-found page served with a real `404` status. |
+| `/` | Inicio | Portada con video de fondo, marcas destacadas que abren el catálogo ya filtrado, puntos fuertes del taller y preguntas frecuentes. |
+| `/catalogo` | Catálogo | Lista de refacciones con búsqueda y filtros, y un botón de cotización por WhatsApp en cada pieza. |
+| `/servicios` | Servicios | Paquetes de servicio y el proceso "cómo trabajamos" en cuatro pasos. |
+| `/nosotros` | Nosotros | Historia, experiencia y valores del taller. |
+| `/resenas` | Reseñas | Testimonios de clientes y calificación general (señalados claramente como contenido de ejemplo). |
+| `/ubicacion` | Ubicación | Mapa incrustado, horarios y datos de contacto. |
+| cualquier otra | 404 | Página de "no encontrado" servida con un estado `404` real. |
 
-A floating WhatsApp button stays visible on every page.
+Un botón flotante de WhatsApp permanece visible en todas las páginas.
 
-## 🛠 Tech Stack
+## 🛠 Tecnologías
 
-| Layer | Technology |
+| Capa | Tecnología |
 | --- | --- |
-| UI | React 18, React Router 7 |
-| Language | TypeScript (strict mode) |
-| Styling | Tailwind CSS 3 |
-| Build | Vite 7 |
-| Hosting | Vercel (SPA rewrites in `vercel.json`); Apache/WAMP supported via `public/.htaccess` |
+| Interfaz | React 18, React Router 7 |
+| Lenguaje | TypeScript (modo estricto) |
+| Estilos | Tailwind CSS 3 |
+| Compilación | Vite 7 |
+| Alojamiento | Vercel (reescrituras SPA en `vercel.json`); compatible con Apache/WAMP mediante `public/.htaccess` |
 
-## 🚀 Getting Started
+## 🚀 Primeros pasos
 
-Requires Node.js 20.19+.
+Requiere Node.js 20.19 o más reciente.
 
 ```bash
 git clone https://github.com/jp-software-dev/web-catalog.git
@@ -60,55 +60,55 @@ npm install
 npm run dev
 ```
 
-| Script | What it does |
+| Comando | Qué hace |
 | --- | --- |
-| `npm run dev` | Start the dev server with hot reload |
-| `npm run build` | Type-check (`tsc -b`) and build to `dist/` |
-| `npm run preview` | Serve the production build locally |
-| `npm run typecheck` | Type-check only |
+| `npm run dev` | Inicia el servidor de desarrollo con recarga en caliente |
+| `npm run build` | Revisa los tipos (`tsc -b`) y compila en `dist/` |
+| `npm run preview` | Sirve la versión de producción en local |
+| `npm run typecheck` | Solo revisa los tipos |
 
-## 🎨 Customizing for a Business
+## 🎨 Adaptarlo a un negocio
 
-| What | Where |
+| Qué | Dónde |
 | --- | --- |
-| Name, tagline, phone, WhatsApp, email, address, hours, social links, map | `src/data/business.ts` |
-| Catalog products, brands, years and categories | `src/data/inventory.ts` |
-| Frequently asked questions | `src/data/faq.ts` |
-| Page titles and meta descriptions | `src/routes.ts` |
-| Colors, font and animations | `tailwind.config.ts` |
-| Images and background video | `src/assets/` |
-| Production domain | `siteUrl` in `business.ts`, plus `index.html`, `public/sitemap.xml` and `public/robots.txt` |
+| Nombre, eslogan, teléfono, WhatsApp, correo, dirección, horarios, redes sociales y mapa | `src/data/business.ts` |
+| Productos del catálogo, marcas, años y categorías | `src/data/inventory.ts` |
+| Preguntas frecuentes | `src/data/faq.ts` |
+| Títulos y descripciones de cada página | `src/routes.ts` |
+| Colores, fuente y animaciones | `tailwind.config.ts` |
+| Imágenes y video de fondo | `src/assets/` |
+| Dominio de producción | `siteUrl` en `business.ts`, además de `index.html`, `public/sitemap.xml` y `public/robots.txt` |
 
-Adding a product is one line in `inventory.ts`; TypeScript rejects unknown brands, years or categories at build time.
+Agregar un producto es una línea en `inventory.ts`; TypeScript rechaza marcas, años o categorías desconocidas al compilar.
 
-## 📁 Project Structure
+## 📁 Estructura del proyecto
 
 ```
 src/
-├── components/     # Pages (Home, Catalog, Services, …) and Layout (nav + footer)
-├── data/           # business.ts (contact & brand) · inventory.ts (catalog) · faq.ts
-├── hooks/          # usePageMeta — per-page title, description and Open Graph
-├── routes.ts       # Route paths, labels and SEO metadata
-└── main.tsx        # App entry point
+├── components/     # Páginas (Home, Catalog, Services, …) y Layout (navegación y pie)
+├── data/           # business.ts (contacto y marca) · inventory.ts (catálogo) · faq.ts
+├── hooks/          # usePageMeta: título, descripción y Open Graph por página
+├── routes.ts       # Rutas, etiquetas y metadatos SEO
+└── main.tsx        # Punto de entrada
 public/             # favicon, robots.txt, sitemap.xml, .htaccess
 ```
 
-## ☁️ Deployment
+## ☁️ Despliegue
 
-- **Vercel:** import the repository and deploy with the defaults (`npm run build`, output `dist/`). `vercel.json` rewrites each section route to `index.html` so direct visits to `/catalogo` or `/servicios` work, while unknown routes still return `404`.
-- **Apache / WAMP:** upload the contents of `dist/`. `public/.htaccess` (copied into the build) does the same route mapping and serves the custom 404 page.
+- **Vercel:** importa el repositorio y despliega con los valores por defecto (`npm run build`, salida `dist/`). `vercel.json` reescribe cada ruta de sección a `index.html` para que funcionen las visitas directas a `/catalogo` o `/servicios`, y las rutas desconocidas siguen devolviendo `404`.
+- **Apache / WAMP:** sube el contenido de `dist/`. `public/.htaccess` (que se copia al compilar) hace el mismo mapeo de rutas y sirve la página 404.
 
-Before going live, update the production domain in `src/data/business.ts`, `index.html`, `public/sitemap.xml` and `public/robots.txt`.
+Antes de publicarlo, actualiza el dominio de producción en `src/data/business.ts`, `index.html`, `public/sitemap.xml` y `public/robots.txt`.
 
-## Branches
+## Ramas
 
-| Branch | Purpose |
+| Rama | Propósito |
 | --- | --- |
-| `main` | Default branch and production. |
-| `development` | Day-to-day work; merge into `main` to publish. |
+| `main` | Rama principal y de producción. |
+| `development` | Trabajo diario; se integra en `main` para publicar. |
 
-## 🗺 Roadmap
+## 🗺 Próximos pasos
 
-- Pre-rendering each route to static HTML for richer social previews
-- Real product photos per part
-- Compressed background video with a poster image
+- Prerenderizar cada ruta a HTML estático para mejorar las vistas previas en redes sociales
+- Fotos reales de cada refacción
+- Video de fondo comprimido con imagen de portada
