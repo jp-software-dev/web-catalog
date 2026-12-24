@@ -10,8 +10,6 @@
 
 Plantilla de sitio web lista para producción, pensada para talleres automotrices y refaccionarias: catálogo de piezas con filtros, páginas de servicios e información de ubicación, con cada solicitud de cotización enviada directo a WhatsApp. Es una aplicación rápida de una sola página con identidad visual *dorado oscuro*, diseñada para lanzar un negocio nuevo editando dos archivos de datos.
 
-**Demo en vivo:** [web-catalog-alpha.vercel.app](https://web-catalog-alpha.vercel.app)
-
 > El número de teléfono y WhatsApp es real; el correo, la dirección, las redes sociales y las reseñas son contenido de ejemplo.
 
 ## ✨ Funciones
