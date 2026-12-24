@@ -9,7 +9,6 @@ export default function StructuredData() {
     description: business.description,
     url: business.siteUrl,
     telephone: business.phoneE164,
-    email: business.email,
     address: {
       '@type': 'PostalAddress',
       addressLocality: business.address.locality,

@@ -10,7 +10,7 @@ export const business = {
   phoneDisplay: '729 836 9274',
   phoneE164: '+527298369274',
   whatsappNumber: '527298369274',
-  email: 'contacto@ejemplo.com',
+  email: 'tu correo aquí',
 
   address: {
     locality: 'Ciudad',
@@ -37,4 +37,4 @@ export const whatsappLink = (message?: string): string =>
   `https://wa.me/${business.whatsappNumber}${message ? `?text=${encodeURIComponent(message)}` : ''}`;
 
 export const phoneLink = `tel:${business.phoneE164}`;
-export const emailLink = `mailto:${business.email}`;
+export const emailLink = '#';
