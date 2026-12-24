@@ -7,10 +7,9 @@ export const business = {
   description: 'Taller y refaccionaria especializada en transmisiones automáticas y direcciones hidráulicas.',
   siteUrl: 'https://web-catalog-alpha.vercel.app',
 
-  phoneDisplay: '729 836 9274',
-  phoneE164: '+527298369274',
+  phoneDisplay: 'tu número aquí',
   whatsappNumber: '527298369274',
-  email: 'contacto@ejemplo.com',
+  email: 'tu correo aquí',
 
   address: {
     locality: 'Ciudad',
@@ -36,5 +35,5 @@ export const business = {
 export const whatsappLink = (message?: string): string =>
   `https://wa.me/${business.whatsappNumber}${message ? `?text=${encodeURIComponent(message)}` : ''}`;
 
-export const phoneLink = `tel:${business.phoneE164}`;
-export const emailLink = `mailto:${business.email}`;
+export const phoneLink = whatsappLink();
+export const emailLink = '#';
