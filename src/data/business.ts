@@ -12,10 +12,10 @@ export const business = {
   email: 'tu correo aquí',
 
   address: {
-    locality: 'Ciudad',
-    region: 'Estado',
+    locality: 'Ciudad de México',
+    region: 'CDMX',
     country: 'MX',
-    display: 'Av. Principal 123, Centro',
+    display: 'Ciudad de México',
   },
 
   hours: [
@@ -29,7 +29,7 @@ export const business = {
     tiktok: 'https://www.tiktok.com/@vanguard.devsec',
   },
 
-  mapsEmbedUrl: 'https://www.google.com/maps?q=M%C3%A9xico&output=embed',
+  mapsEmbedUrl: 'https://www.google.com/maps?q=Ciudad+de+Mexico,Mexico&output=embed',
   googleReviewsUrl: 'https://www.google.com/maps/search/?api=1&query=Refacciones',
 } as const;
 
