@@ -24,9 +24,11 @@ export const business = {
   ],
 
   social: {
-    facebook: 'https://www.facebook.com/people/Vanguard-DevSec/61591900231802/',
+    facebook: 'https://www.facebook.com/profile.php?id=61591900231802',
     instagram: 'https://www.instagram.com/vanguard.devsec',
-    tiktok: 'https://www.tiktok.com/@vanguard.devsec',
+    tiktok: 'https://www.tiktok.com/@vanguarddevsec',
+    youtube: 'https://www.youtube.com/@vanguarddevsec',
+    linkedin: 'https://www.linkedin.com/in/vanguarddevsec',
   },
 
   mapsEmbedUrl: 'https://www.google.com/maps?q=Ciudad+de+Mexico,Mexico&output=embed',
