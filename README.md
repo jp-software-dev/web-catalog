@@ -10,7 +10,19 @@
 
 Plantilla de sitio web lista para producción, pensada para talleres automotrices y refaccionarias: catálogo de piezas con filtros, páginas de servicios e información de ubicación, con cada solicitud de cotización enviada directo a WhatsApp. Es una aplicación rápida de una sola página con identidad visual *azul estudio y dorado suave*, diseñada para lanzar un negocio nuevo editando dos archivos de datos.
 
-> El número de teléfono y WhatsApp es real; el correo, la dirección, las redes sociales y las reseñas son contenido de ejemplo.
+> El WhatsApp y las redes sociales son los de Vanguard DevSec; el correo, la dirección y las reseñas son contenido de ejemplo.
+
+## Recorrido del sitio
+
+<img src="docs/recorrido.gif" alt="Recorrido en video de todo el sitio" width="100%">
+
+<table>
+<tr><td width="50%" valign="top"><img src="docs/inicio.jpg" alt="Inicio" width="100%"><br><sub>Inicio</sub></td><td width="50%" valign="top"><img src="docs/nosotros.jpg" alt="Nosotros" width="100%"><br><sub>Nosotros</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/servicios.jpg" alt="Servicios" width="100%"><br><sub>Servicios</sub></td><td width="50%" valign="top"><img src="docs/catalogo.jpg" alt="Catálogo" width="100%"><br><sub>Catálogo</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/resenas.jpg" alt="Reseñas" width="100%"><br><sub>Reseñas</sub></td><td width="50%" valign="top"><img src="docs/ubicacion.jpg" alt="Ubicación" width="100%"><br><sub>Ubicación</sub></td></tr>
+</table>
+
+**Redes enlazadas en el pie:** [Facebook](https://www.facebook.com/profile.php?id=61591900231802) · [Instagram](https://www.instagram.com/vanguard.devsec) · [TikTok](https://www.tiktok.com/@vanguarddevsec) · [YouTube](https://www.youtube.com/@vanguarddevsec) · [LinkedIn](https://www.linkedin.com/in/vanguarddevsec), de Vanguard DevSec. El botón flotante abre su WhatsApp.
 
 ## ✨ Funciones
 
