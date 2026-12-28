@@ -22,7 +22,7 @@ Plantilla de sitio web lista para producción, pensada para talleres automotrice
 <tr><td width="50%" valign="top"><img src="docs/resenas.jpg" alt="Reseñas" width="100%"><br><sub>Reseñas</sub></td><td width="50%" valign="top"><img src="docs/ubicacion.jpg" alt="Ubicación" width="100%"><br><sub>Ubicación</sub></td></tr>
 </table>
 
-**Redes enlazadas en el pie:** [Facebook](https://www.facebook.com/profile.php?id=61591900231802) · [Instagram](https://www.instagram.com/vanguard.devsec) · [TikTok](https://www.tiktok.com/@vanguarddevsec) · [YouTube](https://www.youtube.com/@vanguarddevsec) · [LinkedIn](https://www.linkedin.com/in/vanguarddevsec), de Vanguard DevSec. El botón flotante abre su WhatsApp.
+**Redes enlazadas en el pie:** [LinkedIn](https://www.linkedin.com/in/vanguarddevsec) · [Facebook](https://www.facebook.com/profile.php?id=61591900231802) · [Instagram](https://www.instagram.com/vanguard.devsec) · [TikTok](https://www.tiktok.com/@vanguarddevsec) · [YouTube](https://www.youtube.com/@vanguarddevsec), de Vanguard DevSec. El botón flotante abre su WhatsApp.
 
 ## ✨ Funciones
 
