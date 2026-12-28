@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react'
-import { ArrowLeft, ArrowUpRight, Plus, X } from 'lucide-react'
+import { Plus, X } from 'lucide-react'
 import { systems, hotspots, type HotspotId, type SystemId } from './content'
 import HoverVideo from './HoverVideo'
 import AppearanceMenu from './AppearanceMenu'
@@ -159,8 +159,6 @@ function Experience() {
   return <div className={`experience phase-${phase} ${reduced ? 'reduced' : ''}`} style={{ '--scene-width': typeof plane.width === 'number' ? `${plane.width}px` : undefined, '--scene-height': typeof plane.height === 'number' ? `${plane.height}px` : undefined } as CSSProperties} aria-busy={busy}>
     <header className="masthead">
       <a className="wordmark" href="/" aria-label="Return to overview">VEYRA</a>
-      <span className="header-middle">Electric vehicle design</span>
-      <span className="concept-label">Independent concept</span>
     </header>
 
     <section ref={stage} className="stage" aria-label="Explore vehicle systems">
@@ -189,7 +187,7 @@ function Experience() {
             {appearance === id && !appearanceClosing && <AppearanceMenu mode={id} selected={optionId} loaded={loadedOptions} unavailable={failedOptions} waiting={!neutral} onSelect={chooseAppearance} onClose={() => closeAppearance()}/>}
           </div>
           return <button key={id} ref={node => { if (target) entryButtons.current[target] = node }} className={`hotspot ${hovered === id ? 'active' : ''}`} style={{ left: `${item.anchor.x}%`, top: `${item.anchor.y}%` }} disabled={!enabled} onPointerEnter={() => { if (enabled) setHovered(id) }} onPointerLeave={() => setHovered(null)} onFocus={() => { if (enabled) setHovered(id) }} onBlur={() => setHovered(null)} onClick={target ? () => void transition(target) : undefined} aria-label={target ? systems[target].short : item.label}>
-            <span className="hotspot-ring"><Plus size={14} strokeWidth={1.5}/></span><span className="hotspot-label">{item.label}{target && <ArrowUpRight size={15}/>}</span>
+            <span className="hotspot-ring"><Plus size={14} strokeWidth={1.5}/></span><span className="hotspot-label">{item.label}</span>
           </button>
         })}
         {phase === 'detail' && current.points.map((point, i) => <button key={point.label} className={`annotation ${annotation === i ? 'open' : ''}`} style={{ left: `${point.x}%`, top: `${point.y}%` }} aria-label={point.label} aria-expanded={annotation === i} onClick={() => setAnnotation(annotation === i ? null : i)}>
@@ -201,7 +199,7 @@ function Experience() {
         <h1>Electric, inside out.</h1><p className="intro-description"><span>Explore beneath the surface.</span><span>Select a point to begin.</span></p>
       </div>
 
-      {phase !== 'overview' && <button ref={closeButton} className="back" onClick={returnToCar} disabled={busy} aria-label="Back to vehicle"><ArrowLeft size={18}/><span>{phase === 'returning' ? 'Returning to vehicle' : 'Back to vehicle'}</span><kbd>Esc</kbd></button>}
+      {phase !== 'overview' && <button ref={closeButton} className="back" onClick={returnToCar} disabled={busy} aria-label="Back to vehicle"><span>{phase === 'returning' ? 'Returning to vehicle' : 'Back to vehicle'}</span><kbd>Esc</kbd></button>}
 
       <aside className={`detail-copy ${phase === 'detail' ? 'shown' : ''}`} aria-hidden={phase !== 'detail'}>
         <div className="detail-introduction">
@@ -225,7 +223,6 @@ function Experience() {
         <div className="feature-note"><h3>Body finishes</h3><p>Five colours. From studio silver to a vivid electric green.</p></div>
         <div className="feature-note"><h3>Wheel designs</h3><p>Three expressions. Compare multi-spoke, aero and forged wheels.</p></div>
       </div>
-      <div className="footer-baseline"><span>VEYRA — Design study</span><span>{phase === 'overview' ? 'Explore systems. Personalise the exterior.' : 'Illustrative engineering. Concept visualisation.'}</span></div>
     </footer>
     <p className="sr-only" role="status" aria-live="polite">{busy ? `${phase === 'entering' ? 'Opening' : 'Closing'} ${current.label}` : phase === 'detail' ? `${current.label} view. Press Escape to return.` : 'Vehicle overview. Choose a system.'}</p>
     {error && <div className="error-message" role="alert">{error}<button onClick={() => setError('')} aria-label="Dismiss message"><X size={16}/></button></div>}

@@ -6,7 +6,6 @@ export default function Faq() {
     <section className="bg-brand-black py-24 px-4 border-b border-gray-900" aria-labelledby="faq-titulo">
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-12 space-y-4">
-          <p className="text-sm font-bold text-brand-gold uppercase tracking-[0.3em]">Resolvemos tus dudas</p>
           <h2 id="faq-titulo" className="text-4xl md:text-5xl font-black text-white">Preguntas <span className="text-brand-gold">Frecuentes</span></h2>
         </div>
 
@@ -25,7 +24,7 @@ export default function Faq() {
         <p className="text-center text-gray-400 mt-10">
           ¿Tienes otra pregunta?{' '}
           <a href={whatsappLink('Hola, tengo una pregunta')} target="_blank" rel="noreferrer" className="text-brand-gold font-bold hover:text-white transition-colors">
-            Escríbenos por WhatsApp →
+            Escríbenos por WhatsApp
           </a>
         </p>
       </div>
