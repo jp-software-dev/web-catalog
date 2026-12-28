@@ -6,9 +6,9 @@
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Azul estudio](https://img.shields.io/badge/Tema-Azul_estudio-35586E?style=for-the-badge)
+![Pizarra y naranja](https://img.shields.io/badge/Tema-Pizarra_y_naranja-F97316?style=for-the-badge)
 
-Plantilla de sitio web lista para producción, pensada para talleres automotrices y refaccionarias: catálogo de piezas con filtros, páginas de servicios e información de ubicación, con cada solicitud de cotización enviada directo a WhatsApp. Es una aplicación rápida de una sola página con identidad visual *azul estudio y verde eléctrico*, diseñada para lanzar un negocio nuevo editando dos archivos de datos.
+Plantilla de sitio web lista para producción, pensada para talleres automotrices y refaccionarias: catálogo de piezas con filtros, páginas de servicios e información de ubicación, con cada solicitud de cotización enviada directo a WhatsApp. Es una aplicación rápida de una sola página con identidad visual *pizarra oscura y naranja*, diseñada para lanzar un negocio nuevo editando dos archivos de datos.
 
 > El número de teléfono y WhatsApp es real; el correo, la dirección, las redes sociales y las reseñas son contenido de ejemplo.
 
