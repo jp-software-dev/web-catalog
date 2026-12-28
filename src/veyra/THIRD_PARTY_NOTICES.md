@@ -11,3 +11,6 @@ The author offers the bundled concept images, video exports and project screensh
 Space Grotesk is loaded from Google Fonts and is not bundled in this release. Its font software is distributed upstream under the SIL Open Font License; preserve the upstream license if you choose to self-host it. See the [upstream font repository](https://github.com/floriankarsten/space-grotesk).
 
 React, TypeScript, Vite, Tailwind CSS, PostCSS, Autoprefixer and Lucide retain their respective upstream licenses. Dependency packages include their own license files. Lucide uses the ISC license. This repository's MIT license does not replace dependency licenses.
+
+
+Modifications in this project: interface text translated into Spanish, accent colour changed, decorative labels removed, and images converted to WebP.

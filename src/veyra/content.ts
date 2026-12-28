@@ -1,39 +1,39 @@
 export type SystemId = 'battery' | 'drive' | 'optics'
 export const systems = {
   battery: {
-    index: '01', label: 'Battery', category: 'Energy storage', title: 'The energy\nbeneath you.',
-    short: 'Explore the battery pack',
-    description: 'A traction battery stores electrical energy and supplies it to the drive system. In this concept, it sits low beneath the cabin.',
-    benefit: 'A low, flat package leaves the cabin above it open.',
-    image: '/media/battery-blue.png', anchor: { x: 64, y: 72 },
+    index: '01', label: 'Batería', category: 'Almacenamiento de energía', title: 'La energía\nbajo tus pies.',
+    short: 'Explorar la batería',
+    description: 'La batería de tracción almacena la energía eléctrica y alimenta al sistema motriz. En este concepto va abajo, bajo la cabina.',
+    benefit: 'Al ser baja y plana, deja libre la cabina.',
+    image: '/media/battery-blue.webp', anchor: { x: 64, y: 72 },
     points: [
-      { label: 'Cell modules', text: 'Cells grouped into modules store the energy.', x: 31, y: 42 },
-      { label: 'High-voltage connection', text: 'Orange connections mark the high-voltage electrical path in this illustration.', x: 27, y: 55 },
-      { label: 'Protective enclosure', text: 'The pack housing supports and protects the assembly.', x: 49, y: 49 },
+      { label: 'Módulos de celdas', text: 'Las celdas, agrupadas en módulos, guardan la energía.', x: 31, y: 42 },
+      { label: 'Conexión de alto voltaje', text: 'Las conexiones naranjas marcan el recorrido de alto voltaje en esta ilustración.', x: 27, y: 55 },
+      { label: 'Carcasa protectora', text: 'La carcasa sostiene y protege el conjunto.', x: 49, y: 49 },
     ],
   },
   drive: {
-    index: '02', label: 'Electric drive', category: 'Power delivery', title: 'Electricity,\ninto motion.',
-    short: 'Explore the drive unit',
-    description: 'The electric motor turns electrical energy into rotation. A reduction gear transfers that rotation to the wheels.',
-    benefit: 'Control of motor torque gives the driver a responsive connection to the wheels.',
-    image: '/media/drive-blue.png', anchor: { x: 25, y: 48 },
+    index: '02', label: 'Motor eléctrico', category: 'Entrega de potencia', title: 'Electricidad\nen movimiento.',
+    short: 'Explorar el motor',
+    description: 'El motor eléctrico convierte la energía en giro. Un reductor lleva ese giro a las ruedas.',
+    benefit: 'El control del par da una respuesta inmediata en las ruedas.',
+    image: '/media/drive-blue.webp', anchor: { x: 25, y: 48 },
     points: [
-      { label: 'Stator windings', text: 'Stationary windings create a rotating magnetic field.', x: 32, y: 46 },
-      { label: 'Rotor', text: 'The rotor turns within the stator and drives the shaft.', x: 24, y: 49 },
-      { label: 'Reduction gear', text: 'Gearing lowers rotational speed and increases wheel torque.', x: 48, y: 51 },
+      { label: 'Bobinado del estator', text: 'Las bobinas fijas crean un campo magnético giratorio.', x: 32, y: 46 },
+      { label: 'Rotor', text: 'El rotor gira dentro del estator y mueve el eje.', x: 24, y: 49 },
+      { label: 'Engranaje reductor', text: 'El engranaje baja la velocidad de giro y aumenta el par en las ruedas.', x: 48, y: 51 },
     ],
   },
   optics: {
-    index: '03', label: 'Advanced lenses', category: 'Light & optics', title: 'Light,\nshaped precisely.',
-    short: 'Explore the headlamp optics',
-    description: 'Inside this concept headlamp, an LED module produces light and a projection lens shapes it into a controlled beam.',
-    benefit: 'Precise light distribution helps illuminate the road where it is needed.',
-    image: '/media/lenses-blue.png', anchor: { x: 36, y: 60 },
+    index: '03', label: 'Faros', category: 'Luz y óptica', title: 'Luz\ncon precisión.',
+    short: 'Explorar los faros',
+    description: 'Dentro del faro, un módulo LED produce la luz y una lente la convierte en un haz controlado.',
+    benefit: 'La luz se reparte donde el camino la necesita.',
+    image: '/media/lenses-blue.webp', anchor: { x: 36, y: 60 },
     points: [
-      { label: 'Projection lens', text: 'The optical lens directs the light into the designed beam pattern.', x: 32.9, y: 55.7 },
-      { label: 'LED module', text: 'The light source sits behind the projection optics.', x: 50.3, y: 57.2 },
-      { label: 'Heat sink', text: 'Metal fins dissipate heat from the light-source assembly.', x: 61.9, y: 56.3 },
+      { label: 'Lente de proyección', text: 'La lente dirige la luz según el patrón diseñado.', x: 32.9, y: 55.7 },
+      { label: 'Módulo LED', text: 'La fuente de luz va detrás de la óptica.', x: 50.3, y: 57.2 },
+      { label: 'Disipador', text: 'Las aletas de metal disipan el calor del conjunto.', x: 61.9, y: 56.3 },
     ],
   },
 } as const
@@ -41,8 +41,8 @@ export const systemIds: SystemId[] = ['battery', 'drive', 'optics']
 export type HotspotId = SystemId | 'wheels' | 'paint'
 export const hotspots: { id: HotspotId; index: string; label: string; anchor: { x: number; y: number }; target: SystemId | null }[] = [
   ...(['battery', 'drive'] as const).map(id => ({ id, index: systems[id].index, label: systems[id].label, anchor: systems[id].anchor, target: id })),
-  { id: 'paint', index: '03', label: 'Body colour', anchor: { x: 55, y: 51 }, target: null },
-  { id: 'wheels', index: '04', label: 'Wheel design', anchor: { x: 48, y: 71 }, target: null },
+  { id: 'paint', index: '03', label: 'Color de carrocería', anchor: { x: 55, y: 51 }, target: null },
+  { id: 'wheels', index: '04', label: 'Diseño de rines', anchor: { x: 48, y: 71 }, target: null },
 ]
 
 // Enable each pair only after first/last frames, crop and color have been checked.
