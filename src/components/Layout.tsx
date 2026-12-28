@@ -25,7 +25,7 @@ export default function Layout() {
         Saltar al contenido
       </a>
 
-      {/* TopBar Dorada */}
+      {/* Barra superior de contacto */}
       <div className="bg-brand-gold text-black py-2 px-4 hidden md:flex justify-between items-center text-sm font-bold tracking-wide">
         <div className="flex gap-6 max-w-7xl mx-auto w-full px-4">
           <a href={emailLink} className="flex items-center gap-2 hover:underline">
@@ -72,7 +72,7 @@ export default function Layout() {
             {navRoutes.map(key => (
               <NavLink key={key} to={routes[key].path} end className={navLinkClass}>{routes[key].label}</NavLink>
             ))}
-            <Link to={routes.contact.path} className="group bg-brand-gold text-black px-6 py-2.5 rounded-sm font-black hover:bg-yellow-500 transition-all flex items-center gap-2">
+            <Link to={routes.contact.path} className="group bg-brand-gold text-black px-6 py-2.5 rounded-sm font-black hover:bg-brand-goldlight transition-all flex items-center gap-2">
               UBICACIÓN
               <span className="inline-block transition-transform duration-300 group-hover:translate-x-1 text-lg leading-none" aria-hidden="true">→</span>
             </Link>
@@ -85,7 +85,7 @@ export default function Layout() {
             {navRoutes.map(key => (
               <NavLink key={key} to={routes[key].path} end className={navLinkClass}>{routes[key].label}</NavLink>
             ))}
-            <Link to={routes.contact.path} className="bg-brand-gold text-black px-6 py-4 rounded-sm font-black hover:bg-yellow-500 w-full flex justify-center items-center gap-2">
+            <Link to={routes.contact.path} className="bg-brand-gold text-black px-6 py-4 rounded-sm font-black hover:bg-brand-goldlight w-full flex justify-center items-center gap-2">
               UBICACIÓN →
             </Link>
           </div>

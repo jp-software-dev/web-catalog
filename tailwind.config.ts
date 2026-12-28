@@ -9,16 +9,18 @@ export default {
     extend: {
       colors: {
         brand: {
-          gold: '#D4AF37',   // Dorado Premium
-          goldlight: '#F3E5AB', // Dorado claro para hovers
-          dark: '#050505',   // Fondo principal súper oscuro
-          black: '#000000',  // Negro absoluto
-          card: '#111111',   // Gris muy oscuro para tarjetas
-          text: '#F5F5F5'    // Blanco suave
-        }
+          gold: '#edff39',   // Verde eléctrico (acento)
+          goldlight: '#f6ff9a', // Verde claro para hovers
+          dark: '#4a6a82',   // Azul estudio (fondo)
+          black: '#2b475b',  // Azul profundo (barra y contrastes)
+          card: '#35586e',   // Panel para tarjetas
+          text: '#ffffff'    // Blanco
+        },
+        // Grises recalibrados sobre azul: textos secundarios claros y líneas en blanco translúcido
+        gray: { 200: '#f4f8fa', 300: '#e1eaf0', 400: '#d6e2ea', 500: '#bccfdb', 700: '#ffffff45', 800: '#ffffff30', 900: '#ffffff1f' },
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
+        sans: ['Space Grotesk', 'system-ui', 'sans-serif'],
       },
       animation: {
         'fade-in-up': 'fadeInUp 0.8s ease-out forwards',

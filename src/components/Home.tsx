@@ -31,7 +31,7 @@ export default function Home() {
           <p className="text-lg md:text-xl text-gray-200 font-medium mt-6 max-w-2xl border-l-4 border-brand-gold pl-4 drop-shadow-lg">
             Especialistas en Taller y Refacciones de Transmisiones Automáticas y Direcciones Hidráulicas.
           </p>
-          <Link to={routes.catalog.path} className="group mt-10 px-10 py-4 bg-brand-gold text-black font-black uppercase tracking-widest rounded-sm hover:bg-yellow-500 hover:scale-105 transition-all shadow-[0_0_20px_rgba(212,175,55,0.4)] flex items-center gap-2 w-max">
+          <Link to={routes.catalog.path} className="group mt-10 px-10 py-4 bg-brand-gold text-black font-black uppercase tracking-widest rounded-sm hover:bg-brand-goldlight hover:scale-105 transition-all shadow-[0_0_20px_rgba(237,255,57,0.4)] flex items-center gap-2 w-max">
             Catálogo Online 
             <span className="inline-block transition-transform duration-300 group-hover:translate-x-1 text-xl leading-none" aria-hidden="true">→</span>
           </Link>
@@ -65,7 +65,7 @@ export default function Home() {
               <br/><br/>
               Desde diagnósticos de transmisiones automáticas hasta la reconstrucción de direcciones hidráulicas, cada servicio y pieza está diseñada para restaurar el valor y funcionamiento de tu auto.
             </p>
-            <Link to={routes.contact.path} className="group bg-brand-gold text-black px-6 py-3 rounded-sm font-bold uppercase tracking-widest hover:bg-yellow-500 transition-colors flex items-center gap-2 w-max">
+            <Link to={routes.contact.path} className="group bg-brand-gold text-black px-6 py-3 rounded-sm font-bold uppercase tracking-widest hover:bg-brand-goldlight transition-colors flex items-center gap-2 w-max">
               UBICACIÓN 
               <span className="inline-block transition-transform duration-300 group-hover:translate-x-1 text-lg leading-none" aria-hidden="true">→</span>
             </Link>
