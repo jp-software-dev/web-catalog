@@ -26,7 +26,7 @@ export default function Layout() {
       </a>
 
       {/* Barra superior de contacto */}
-      <div className="bg-brand-gold text-black py-2 px-4 hidden md:flex justify-between items-center text-sm font-bold tracking-wide">
+      <div className="bg-brand-card text-white py-2 px-4 hidden md:flex justify-between items-center text-sm font-bold tracking-wide">
         <div className="flex gap-6 max-w-7xl mx-auto w-full px-4">
           <a href={emailLink} className="flex items-center gap-2 hover:underline">
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
@@ -141,7 +141,7 @@ export default function Layout() {
             </ul>
           </div>
         </div>
-        <div className="bg-brand-gold py-4 text-center text-black font-bold text-sm">
+        <div className="bg-brand-card py-4 text-center text-white font-bold text-sm">
           © {new Date().getFullYear()} {business.name}. Todos los derechos reservados.
         </div>
       </footer>
