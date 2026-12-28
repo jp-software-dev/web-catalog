@@ -1,7 +1,7 @@
 import VideoBackground from './VideoBackground';
-import servicio1 from '../assets/images/servicio-1.jpg';
-import servicio2 from '../assets/images/servicio-2.jpg';
-import servicio3 from '../assets/images/servicio-3.jpg';
+import servicio1 from '../assets/images/servicio-diagnostico.jpg';
+import servicio2 from '../assets/images/servicio-transmision.jpg';
+import servicio3 from '../assets/images/servicio-direccion.jpg';
 import { whatsappLink } from '../data/business';
 
 export default function Services() {
@@ -33,7 +33,7 @@ export default function Services() {
           {services.map((srv) => (
             <div key={srv.title} className="bg-brand-card/90 backdrop-blur-sm rounded-sm border border-gray-800 overflow-hidden hover:border-brand-gold transition-colors shadow-2xl flex flex-col group">
               <div className="h-64 overflow-hidden relative">
-                <img src={srv.img} alt={srv.title} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 grayscale group-hover:grayscale-0 opacity-80 group-hover:opacity-100" />
+                <img src={srv.img} alt={srv.title} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
               <div className="p-8 space-y-4 flex flex-col flex-grow">
                 <h2 className="text-2xl font-black text-brand-gold uppercase">{srv.title}</h2>
@@ -56,7 +56,7 @@ export default function Services() {
           <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {steps.map((step, i) => (
               <li key={step.title} className="relative bg-brand-card/90 backdrop-blur-sm border border-gray-800 hover:border-brand-gold transition-colors rounded-sm p-8 text-center shadow-xl group">
-                <div className="w-14 h-14 mx-auto mb-6 rounded-full bg-brand-gold text-black font-black text-2xl flex items-center justify-center shadow-[0_0_20px_rgba(249,115,22,0.3)] group-hover:scale-110 transition-transform" aria-hidden="true">
+                <div className="w-14 h-14 mx-auto mb-6 rounded-full bg-brand-gold text-black font-black text-2xl flex items-center justify-center shadow-[0_0_20px_rgba(255,77,77,0.3)] group-hover:scale-110 transition-transform" aria-hidden="true">
                   {i + 1}
                 </div>
                 <h3 className="text-lg font-black text-white uppercase tracking-wide mb-3">{step.title}</h3>

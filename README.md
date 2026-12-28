@@ -6,9 +6,9 @@
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Pizarra y naranja](https://img.shields.io/badge/Tema-Pizarra_y_naranja-F97316?style=for-the-badge)
+![Grafito y rojo](https://img.shields.io/badge/Tema-Grafito_y_rojo-FF4D4D?style=for-the-badge)
 
-Plantilla de sitio web lista para producción, pensada para talleres automotrices y refaccionarias: catálogo de piezas con filtros, páginas de servicios e información de ubicación, con cada solicitud de cotización enviada directo a WhatsApp. Es una aplicación rápida de una sola página con identidad visual *pizarra oscura y naranja*, diseñada para lanzar un negocio nuevo editando dos archivos de datos.
+Plantilla de sitio web lista para producción, pensada para talleres automotrices y refaccionarias: catálogo de piezas con filtros, páginas de servicios e información de ubicación, con cada solicitud de cotización enviada directo a WhatsApp. Es una aplicación rápida de una sola página con identidad visual *grafito y rojo*, diseñada para lanzar un negocio nuevo editando dos archivos de datos.
 
 > El número de teléfono y WhatsApp es real; el correo, la dirección, las redes sociales y las reseñas son contenido de ejemplo.
 
@@ -114,3 +114,7 @@ Antes de publicar, actualiza el dominio de producción en `src/data/business.ts`
 - Prerenderizar cada ruta a HTML estático para mejorar las vistas previas en redes
 - Fotos reales de cada pieza
 - Video de fondo comprimido con imagen de póster
+
+## Fotografías
+
+Fotos de [Unsplash](https://unsplash.com/license), de uso gratuito (identificadores de `images.unsplash.com`): 1619642751034-765dfdf7c58e, 1771340012319-0b4fca008b54, 1747511578112-3d21e8b3d5d7, 1663642775693-6628f65358be, 1652852592938-15bf8c50ab6d, 1795165317596-ebadd73937c3, 1767884162326-54d3e26d444a y 1660153711902-c149a38587ee.

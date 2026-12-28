@@ -2,7 +2,7 @@ import VideoBackground from './VideoBackground';
 import Faq from './Faq';
 import VeyraScene from '../veyra/VeyraScene';
 import { Link } from 'react-router-dom';
-import homePasion from '../assets/images/home-pasion.jpg';
+import homePasion from '../assets/images/taller-pasion.jpg';
 import { routes } from '../routes';
 import { business } from '../data/business';
 import type { Brand } from '../data/inventory';
@@ -31,7 +31,7 @@ export default function Home() {
           <p className="text-lg md:text-xl text-gray-200 font-medium mt-6 max-w-2xl border-l-4 border-brand-gold pl-4 drop-shadow-lg">
             Especialistas en Taller y Refacciones de Transmisiones Automáticas y Direcciones Hidráulicas.
           </p>
-          <Link to={routes.catalog.path} className="group mt-10 px-10 py-4 bg-brand-gold text-black font-black uppercase tracking-widest rounded-sm hover:bg-brand-goldlight hover:scale-105 transition-all shadow-[0_0_20px_rgba(249,115,22,0.4)] flex items-center gap-2 w-max">
+          <Link to={routes.catalog.path} className="group mt-10 px-10 py-4 bg-brand-gold text-black font-black uppercase tracking-widest rounded-sm hover:bg-brand-goldlight hover:scale-105 transition-all shadow-[0_0_20px_rgba(255,77,77,0.4)] flex items-center gap-2 w-max">
             Catálogo Online 
             <span className="inline-block transition-transform duration-300 group-hover:translate-x-1 text-xl leading-none" aria-hidden="true">→</span>
           </Link>
@@ -56,7 +56,7 @@ export default function Home() {
       <div className="bg-brand-dark py-24 px-4 border-b border-gray-900">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
           <div className="w-full md:w-1/2 relative group">
-            <img src={homePasion} alt="Mecánico trabajando en el taller" loading="lazy" decoding="async" className="relative z-10 w-full h-auto object-cover rounded-sm grayscale group-hover:grayscale-0 transition-all duration-700 shadow-2xl border border-gray-800" />
+            <img src={homePasion} alt="Mecánico trabajando en el taller" loading="lazy" decoding="async" className="relative z-10 w-full h-auto object-cover rounded-sm transition-all duration-700 shadow-2xl border border-gray-800" />
           </div>
           <div className="w-full md:w-1/2 space-y-6">
             <h2 className="text-4xl md:text-5xl font-black text-white leading-tight drop-shadow-lg">Impulsados por la pasión por la <span className="text-brand-gold">mecánica automotriz</span>.</h2>

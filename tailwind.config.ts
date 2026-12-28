@@ -9,15 +9,15 @@ export default {
     extend: {
       colors: {
         brand: {
-          gold: '#f97316',   // Naranja de acción (acento)
-          goldlight: '#fb923c', // Naranja claro para hovers
-          dark: '#0f172a',   // Pizarra (fondo)
-          black: '#0a1120',  // Pizarra profunda (barra y contrastes)
-          card: '#1e293b',   // Panel para tarjetas
+          gold: '#ff4d4d',   // Rojo de acción (acento)
+          goldlight: '#ff7a7a', // Rojo claro para hovers
+          dark: '#141518',   // Grafito (fondo)
+          black: '#0c0d0f',  // Grafito profundo (barra y contrastes)
+          card: '#1d1f23',   // Panel para tarjetas
           text: '#ffffff'    // Blanco
         },
-        // Grises pizarra para textos secundarios y líneas
-        gray: { 200: '#e2e8f0', 300: '#cbd5e1', 400: '#a7b4c6', 500: '#8b9bb1', 700: '#475569', 800: '#334155', 900: '#1e293b' },
+        // Grises neutros para textos secundarios y líneas
+        gray: { 200: '#e8e8ea', 300: '#d4d4d8', 400: '#b4b4bb', 500: '#96969f', 700: '#4a4c54', 800: '#303238', 900: '#232529' },
       },
       fontFamily: {
         sans: ['Space Grotesk', 'system-ui', 'sans-serif'],
