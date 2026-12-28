@@ -56,7 +56,7 @@ export default function Services() {
           <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {steps.map((step, i) => (
               <li key={step.title} className="relative bg-brand-card/90 backdrop-blur-sm border border-gray-800 hover:border-brand-gold transition-colors rounded-sm p-8 text-center shadow-xl group">
-                <div className="w-14 h-14 mx-auto mb-6 rounded-full bg-brand-gold text-black font-black text-2xl flex items-center justify-center shadow-[0_0_20px_rgba(212,175,55,0.3)] group-hover:scale-110 transition-transform" aria-hidden="true">
+                <div className="w-14 h-14 mx-auto mb-6 rounded-full bg-brand-gold text-black font-black text-2xl flex items-center justify-center shadow-[0_0_20px_rgba(237,255,57,0.3)] group-hover:scale-110 transition-transform" aria-hidden="true">
                   {i + 1}
                 </div>
                 <h3 className="text-lg font-black text-white uppercase tracking-wide mb-3">{step.title}</h3>

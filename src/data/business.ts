@@ -24,8 +24,9 @@ export const business = {
   ],
 
   social: {
-    facebook: 'https://www.facebook.com/',
-    instagram: 'https://www.instagram.com/',
+    facebook: 'https://www.facebook.com/people/Vanguard-DevSec/61591900231802/',
+    instagram: 'https://www.instagram.com/vanguard.devsec',
+    tiktok: 'https://www.tiktok.com/@vanguard.devsec',
   },
 
   mapsEmbedUrl: 'https://www.google.com/maps?q=M%C3%A9xico&output=embed',

@@ -6,9 +6,9 @@
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Dorado oscuro](https://img.shields.io/badge/Tema-Dorado_oscuro-FFD700?style=for-the-badge)
+![Azul estudio](https://img.shields.io/badge/Tema-Azul_estudio-35586E?style=for-the-badge)
 
-Plantilla de sitio web lista para producción, pensada para talleres automotrices y refaccionarias: catálogo de piezas con filtros, páginas de servicios e información de ubicación, con cada solicitud de cotización enviada directo a WhatsApp. Es una aplicación rápida de una sola página con identidad visual *dorado oscuro*, diseñada para lanzar un negocio nuevo editando dos archivos de datos.
+Plantilla de sitio web lista para producción, pensada para talleres automotrices y refaccionarias: catálogo de piezas con filtros, páginas de servicios e información de ubicación, con cada solicitud de cotización enviada directo a WhatsApp. Es una aplicación rápida de una sola página con identidad visual *azul estudio y verde eléctrico*, diseñada para lanzar un negocio nuevo editando dos archivos de datos.
 
 > El número de teléfono y WhatsApp es real; el correo, la dirección, las redes sociales y las reseñas son contenido de ejemplo.
 
@@ -27,7 +27,7 @@ Plantilla de sitio web lista para producción, pensada para talleres automotrice
 
 | Ruta | Página | Qué muestra |
 | --- | --- | --- |
-| `/` | Inicio | Portada con video de fondo, marcas destacadas que abren el catálogo ya filtrado, puntos fuertes del taller y preguntas frecuentes. |
+| `/` | Inicio | Escena interactiva de un auto conceptual (capó, batería, pintura y rines), portada con video, marcas destacadas que abren el catálogo ya filtrado, puntos fuertes del taller y preguntas frecuentes. |
 | `/catalogo` | Catálogo | Lista de piezas con búsqueda y filtros, con botón de cotización por WhatsApp en cada una. |
 | `/servicios` | Servicios | Paquetes de servicio y el proceso de «cómo trabajamos» en cuatro pasos. |
 | `/nosotros` | Nosotros | Historia, experiencia y valores del taller. |
@@ -36,6 +36,10 @@ Plantilla de sitio web lista para producción, pensada para talleres automotrice
 | cualquier otra | 404 | Página de «no encontrado» servida con estado `404` real. |
 
 Un botón flotante de WhatsApp permanece visible en todas las páginas.
+
+## 🚘 Escena interactiva de portada
+
+Adaptación de [VEYRA](https://github.com/amirmushichge/veyra-interactive-car) `v1.0.0`, de Amir Mušić (licencia MIT). El código vive en `src/veyra/` y los medios en `public/media/`, sin modificar; la licencia y los avisos originales se conservan junto a ellos. VEYRA es un auto ficticio.
 
 ## 🛠 Tecnologías
 

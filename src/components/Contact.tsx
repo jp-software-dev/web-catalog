@@ -38,7 +38,7 @@ export default function Contact() {
               </div>
            </div>
 
-          <div className="w-full md:w-2/3 h-[500px] bg-brand-card rounded-sm border border-brand-gold/30 overflow-hidden shadow-[0_0_20px_rgba(212,175,55,0.1)] grayscale hover:grayscale-0 transition-all duration-700">
+          <div className="w-full md:w-2/3 h-[500px] bg-brand-card rounded-sm border border-brand-gold/30 overflow-hidden shadow-[0_0_20px_rgba(237,255,57,0.1)] grayscale hover:grayscale-0 transition-all duration-700">
             <iframe 
               src={business.mapsEmbedUrl}
               title={`Mapa de ubicación de ${business.name}`} 

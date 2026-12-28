@@ -1,5 +1,6 @@
 import VideoBackground from './VideoBackground';
 import Faq from './Faq';
+import VeyraScene from '../veyra/VeyraScene';
 import { Link } from 'react-router-dom';
 import homePasion from '../assets/images/home-pasion.jpg';
 import { routes } from '../routes';
@@ -18,18 +19,19 @@ const featuredBrands: { brand: Brand; style: string }[] = [
 export default function Home() {
   return (
     <div className="w-full bg-brand-dark">
-      
+      <VeyraScene />
+
       <div className="relative h-[85vh] w-full flex items-center justify-start overflow-hidden bg-brand-black">
         <VideoBackground opacity="opacity-50" />
         <div className="absolute inset-0 bg-gradient-to-r from-brand-black via-brand-dark/70 to-transparent"></div>
         <div className="relative z-10 px-4 lg:px-16 max-w-7xl w-full animate-fade-in-up">
-          <h1 className="text-5xl md:text-7xl font-black tracking-tighter text-white leading-tight max-w-3xl drop-shadow-2xl">
+          <h2 className="text-5xl md:text-7xl font-black tracking-tighter text-white leading-tight max-w-3xl drop-shadow-2xl">
             Precisión <span className="text-brand-gold">Mecánica</span><br/> para tu Vehículo.
-          </h1>
+          </h2>
           <p className="text-lg md:text-xl text-gray-200 font-medium mt-6 max-w-2xl border-l-4 border-brand-gold pl-4 drop-shadow-lg">
             Especialistas en Taller y Refacciones de Transmisiones Automáticas y Direcciones Hidráulicas.
           </p>
-          <Link to={routes.catalog.path} className="group mt-10 px-10 py-4 bg-brand-gold text-black font-black uppercase tracking-widest rounded-sm hover:bg-yellow-500 hover:scale-105 transition-all shadow-[0_0_20px_rgba(212,175,55,0.4)] flex items-center gap-2 w-max">
+          <Link to={routes.catalog.path} className="group mt-10 px-10 py-4 bg-brand-gold text-black font-black uppercase tracking-widest rounded-sm hover:bg-brand-goldlight hover:scale-105 transition-all shadow-[0_0_20px_rgba(237,255,57,0.4)] flex items-center gap-2 w-max">
             Catálogo Online 
             <span className="inline-block transition-transform duration-300 group-hover:translate-x-1 text-xl leading-none" aria-hidden="true">→</span>
           </Link>
@@ -63,7 +65,7 @@ export default function Home() {
               <br/><br/>
               Desde diagnósticos de transmisiones automáticas hasta la reconstrucción de direcciones hidráulicas, cada servicio y pieza está diseñada para restaurar el valor y funcionamiento de tu auto.
             </p>
-            <Link to={routes.contact.path} className="group bg-brand-gold text-black px-6 py-3 rounded-sm font-bold uppercase tracking-widest hover:bg-yellow-500 transition-colors flex items-center gap-2 w-max">
+            <Link to={routes.contact.path} className="group bg-brand-gold text-black px-6 py-3 rounded-sm font-bold uppercase tracking-widest hover:bg-brand-goldlight transition-colors flex items-center gap-2 w-max">
               UBICACIÓN 
               <span className="inline-block transition-transform duration-300 group-hover:translate-x-1 text-lg leading-none" aria-hidden="true">→</span>
             </Link>
