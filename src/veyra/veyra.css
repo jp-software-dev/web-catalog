@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400&display=swap');
 :where(.veyra){
-  --sky:#708fa2; --acid:#edff39; --ink:#fff; --muted:#e1eaf0; --panel:#35586e; --line:#ffffff30; --on-acid:#10190c;
+  --sky:#708fa2; --acid:#e8c170; --ink:#fff; --muted:#e1eaf0; --panel:#35586e; --line:#ffffff30; --on-acid:#10190c;
   --radius-panel:12px; --radius-control:7px; --gutter:clamp(24px,4vw,72px);
   --studio:#6b879d;
   --ease:cubic-bezier(.22,.7,.25,1); --ui-fast:180ms; --ui-enter:240ms;
@@ -45,10 +45,10 @@
 :where(.veyra) .intro-description span{display:block}
 :where(.veyra) .eyebrow{font-size:14px;font-weight:400;line-height:1.35;color:var(--muted);margin:0 0 16px}
 :where(.veyra) .hotspot{position:absolute;transform:translate(-50%,-50%);z-index:3;display:flex;align-items:center;justify-content:center;width:48px;height:48px;border:0;background:none;padding:0;border-radius:50%;transition:opacity var(--ui-fast)}
-:where(.veyra) .hotspot-ring{position:relative;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;color:var(--on-acid);background:var(--acid);box-shadow:0 0 0 5px #edff3914;transition:transform var(--ui-fast),box-shadow var(--ui-fast)}
-:where(.veyra) .hotspot-ring:after{content:'';position:absolute;inset:-5px;border:1px solid #edff3950;border-radius:50%;animation:breath 5s ease-in-out infinite}
+:where(.veyra) .hotspot-ring{position:relative;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;color:var(--on-acid);background:var(--acid);box-shadow:0 0 0 5px #e8c17014;transition:transform var(--ui-fast),box-shadow var(--ui-fast)}
+:where(.veyra) .hotspot-ring:after{content:'';position:absolute;inset:-5px;border:1px solid #e8c17050;border-radius:50%;animation:breath 5s ease-in-out infinite}
 @keyframes breath{0%,100%{opacity:.2;transform:scale(1)}50%{opacity:.5;transform:scale(1.07)}}
-:where(.veyra) .hotspot.active .hotspot-ring,:where(.veyra) .hotspot:hover:not(:disabled) .hotspot-ring{transform:scale(1.06);box-shadow:0 0 0 5px #edff3920}
+:where(.veyra) .hotspot.active .hotspot-ring,:where(.veyra) .hotspot:hover:not(:disabled) .hotspot-ring{transform:scale(1.06);box-shadow:0 0 0 5px #e8c17020}
 :where(.veyra) .hotspot:disabled{opacity:.28;cursor:default;pointer-events:none}
 :where(.veyra) .hotspot:disabled .hotspot-ring:after{animation:none;opacity:0}
 :where(.veyra) .hotspot-label{position:absolute;bottom:calc(100% + 2px);left:50%;transform:translate(-50%,4px);opacity:0;display:flex;gap:10px;align-items:center;white-space:nowrap;background:var(--acid);color:var(--on-acid);border-radius:var(--radius-control);padding:11px 14px;font-size:14px;line-height:1.25;transition:opacity var(--ui-fast),transform var(--ui-enter) var(--ease);pointer-events:none}
@@ -75,7 +75,7 @@
 :where(.veyra) .appearance-caption small{display:block;font-size:12px;color:var(--muted);margin-top:2px}
 @keyframes menu-in{from{opacity:0;translate:0 5px}to{opacity:1;translate:0 0}}
 :where(.veyra) .back{position:absolute;z-index:5;left:calc((100% - var(--scene-width)) / 2);top:22px;display:flex;align-items:center;gap:10px;min-height:44px;background:var(--acid);color:var(--on-acid);border:1px solid transparent;border-radius:var(--radius-control);padding:10px 14px;font-size:14px;line-height:1.25;transition:background var(--ui-fast)}
-:where(.veyra) .back:hover:not(:disabled){background:#f3ff86}
+:where(.veyra) .back:hover:not(:disabled){background:#f1d08c}
 :where(.veyra) .back kbd{font:inherit;font-size:12px;border-left:1px solid #18394b38;padding-left:9px;margin-left:8px}
 :where(.veyra) .back:disabled{opacity:.6}
 :where(.veyra) .detail-copy{position:absolute;z-index:4;right:calc((100% - var(--scene-width)) / 2 + 26px);top:114px;width:calc(var(--scene-width) * .3);max-width:380px;max-height:calc(var(--scene-height) - 52px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#ffffff50 transparent;opacity:0;pointer-events:none;transform:translateY(15px);transition:opacity .65s,transform .8s}
@@ -96,7 +96,7 @@
 :where(.veyra) .benefit p{font-size:14px;line-height:1.4;margin:6px 0}
 :where(.veyra) .annotation{position:absolute;z-index:3;border:0;background:transparent;display:flex;align-items:center;gap:9px;transform:translate(-50%,-50%);padding:8px;min-width:44px;min-height:44px;border-radius:50%}
 :where(.veyra) .annotation>span:first-child{width:28px;height:28px;background:var(--acid);color:var(--on-acid);border-radius:50%;display:grid;place-items:center;font-size:12px}
-:where(.veyra) .annotation.open>span:first-child{box-shadow:0 0 0 4px #edff3928}
+:where(.veyra) .annotation.open>span:first-child{box-shadow:0 0 0 4px #e8c17028}
 :where(.veyra) .annotation-label{font-size:14px;line-height:1.25;color:var(--on-acid);background:var(--acid);border-radius:var(--radius-control);padding:10px 12px;white-space:nowrap;opacity:0;transition:opacity var(--ui-fast);position:absolute;bottom:100%;left:0;pointer-events:none}
 :where(.veyra) .annotation:hover .annotation-label,:where(.veyra) .annotation:focus-visible .annotation-label,:where(.veyra) .annotation.open .annotation-label{opacity:1}
 :where(.veyra) .transition-status{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);font-size:14px;display:flex;align-items:center;gap:10px;color:var(--muted);white-space:nowrap}

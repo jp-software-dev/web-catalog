@@ -5,11 +5,10 @@ export default function Contact() {
   return (
     <section className="relative py-24 px-4 min-h-screen flex items-center border-t border-gray-900">
       <VideoBackground opacity="opacity-20" />
-      <div className="absolute inset-0 bg-gradient-to-t from-brand-black via-brand-dark/90 to-brand-black"></div>
+      <div className="absolute inset-0 bg-brand-dark/90"></div>
       
       <div className="relative z-10 max-w-6xl mx-auto flex flex-col gap-12 w-full animate-fade-in-up text-center">
         <div className="space-y-4">
-             <span className="text-brand-gold font-bold text-sm uppercase tracking-widest block">Ubicación del Taller</span>
              <h1 className="text-4xl md:text-5xl font-black text-white">Visítanos en el Taller</h1>
              <p className="text-gray-400 text-lg max-w-2xl mx-auto">Te esperamos en nuestras instalaciones para brindarte la mejor atención y diagnóstico para tu vehículo.</p>
         </div>
@@ -32,13 +31,13 @@ export default function Contact() {
                  </div>
                  <h2 className="text-white font-bold text-lg mb-2">Llámanos</h2>
                  <a href={phoneLink} className="text-gray-400 hover:text-white transition-colors">{business.phoneDisplay}</a>
-                 <a href={whatsappLink()} target="_blank" rel="noreferrer" className="text-brand-gold font-bold text-sm uppercase tracking-widest mt-4 hover:text-white transition-colors flex items-center gap-1">
-                   WhatsApp <span className="inline-block transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true">→</span>
+                 <a href={whatsappLink()} target="_blank" rel="noreferrer" className="text-brand-gold font-bold text-sm mt-4 hover:text-white transition-colors flex items-center gap-1">
+                   WhatsApp
                  </a>
               </div>
            </div>
 
-          <div className="w-full md:w-2/3 h-[500px] bg-brand-card rounded-sm border border-brand-gold/30 overflow-hidden shadow-[0_0_20px_rgba(237,255,57,0.1)] transition-all duration-700">
+          <div className="w-full md:w-2/3 h-[500px] bg-brand-card rounded-sm border border-brand-gold/30 overflow-hidden transition-all duration-700">
             <iframe 
               src={business.mapsEmbedUrl}
               title={`Mapa de ubicación de ${business.name}`} 

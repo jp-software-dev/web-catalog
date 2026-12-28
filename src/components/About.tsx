@@ -4,16 +4,21 @@ import nosotros1 from '../assets/images/nosotros-experiencia.jpg';
 import nosotros2 from '../assets/images/nosotros-calidad.jpg';
 import nosotros3 from '../assets/images/nosotros-garantia.jpg';
 
+const values = [
+  { title: 'Experiencia técnica', img: nosotros1, text: 'Contamos con años de experiencia diagnosticando y reparando sistemas hidráulicos y transmisiones automáticas de todas las marcas.' },
+  { title: 'Calidad original', img: nosotros2, text: 'Utilizamos exclusivamente refacciones OEM y de alto rendimiento para asegurar que tu reparación sea duradera y confiable.' },
+  { title: 'Garantía total', img: nosotros3, text: 'Cada servicio y pieza que sale de nuestras instalaciones cuenta con garantía por escrito para tu total tranquilidad.' },
+];
+
 export default function About() {
   return (
     <div className="w-full bg-brand-dark">
       <section className="relative min-h-[60vh] flex items-center justify-center bg-brand-black overflow-hidden">
         <VideoBackground opacity="opacity-30" />
-        <div className="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-brand-dark"></div>
+        <div className="absolute inset-0 bg-brand-dark/60"></div>
         
         <div className="relative z-10 max-w-4xl mx-auto px-4 text-center space-y-8 animate-fade-in-up">
-          <p className="text-sm font-bold text-brand-gold uppercase tracking-[0.3em]">Sobre Nosotros</p>
-          <h1 className="text-4xl md:text-6xl font-black text-white leading-tight drop-shadow-2xl">Expertos en <span className="text-brand-gold border-b-2 border-brand-gold">Transmisiones</span> y Direcciones.</h1>
+          <h1 className="text-4xl md:text-6xl font-black text-white leading-tight">Expertos en <span className="text-brand-gold">Transmisiones</span> y Direcciones.</h1>
         </div>
       </section>
 
@@ -35,32 +40,16 @@ export default function About() {
       </section>
 
       <section className="bg-brand-dark py-20 px-4">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
-          
-          <div className="bg-brand-card/80 border border-gray-800 rounded-sm overflow-hidden group shadow-lg flex flex-col">
-            <img src={nosotros1} alt="Experiencia" loading="lazy" decoding="async" className="w-full h-56 object-cover transition-all duration-500" />
-            <div className="p-8 flex-grow">
-              <h3 className="text-xl font-black text-brand-gold uppercase mb-3">Experiencia Técnica</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">Contamos con años de experiencia diagnosticando y reparando sistemas hidráulicos y transmisiones automáticas de todas las marcas.</p>
+        <div className="max-w-6xl mx-auto divide-y divide-gray-800">
+          {values.map(({ title, text, img }) => (
+            <div key={title} className="flex flex-col md:flex-row md:even:flex-row-reverse gap-10 items-center py-12 first:pt-0 last:pb-0">
+              <img src={img} alt={title} loading="lazy" decoding="async" className="w-full md:w-1/2 h-64 object-cover rounded-sm" />
+              <div className="w-full md:w-1/2">
+                <h3 className="text-2xl font-black text-white mb-3">{title}</h3>
+                <p className="text-gray-400 text-lg leading-relaxed">{text}</p>
+              </div>
             </div>
-          </div>
-
-          <div className="bg-brand-card/80 border border-gray-800 rounded-sm overflow-hidden group shadow-lg flex flex-col">
-            <img src={nosotros2} alt="Calidad" loading="lazy" decoding="async" className="w-full h-56 object-cover transition-all duration-500" />
-            <div className="p-8 flex-grow">
-              <h3 className="text-xl font-black text-brand-gold uppercase mb-3">Calidad Original</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">Utilizamos exclusivamente refacciones OEM y de alto rendimiento para asegurar que tu reparación sea duradera y confiable.</p>
-            </div>
-          </div>
-
-          <div className="bg-brand-card/80 border border-gray-800 rounded-sm overflow-hidden group shadow-lg flex flex-col">
-            <img src={nosotros3} alt="Garantía" loading="lazy" decoding="async" className="w-full h-56 object-cover transition-all duration-500" />
-            <div className="p-8 flex-grow">
-              <h3 className="text-xl font-black text-brand-gold uppercase mb-3">Garantía Total</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">Cada servicio y pieza que sale de nuestras instalaciones cuenta con garantía por escrito para tu total tranquilidad.</p>
-            </div>
-          </div>
-
+          ))}
         </div>
       </section>
     </div>

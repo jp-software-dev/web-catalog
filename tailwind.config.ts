@@ -9,8 +9,8 @@ export default {
     extend: {
       colors: {
         brand: {
-          gold: '#edff39',   // Amarillo de la escena 3D (acento)
-          goldlight: '#f3ff86', // Amarillo claro para hovers
+          gold: '#e8c170',   // Dorado suave (acento)
+          goldlight: '#f1d08c', // Dorado claro para hovers
           dark: '#1e3242',   // Azul estudio profundo (fondo)
           black: '#162633',  // Azul noche (barra y contrastes)
           card: '#294256',   // Panel para tarjetas

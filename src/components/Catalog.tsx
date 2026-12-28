@@ -82,7 +82,7 @@ export default function Catalog() {
       <div className="max-w-7xl mx-auto animate-fade-in-up">
         
         <div className="text-center mb-12">
-          <h1 className="text-3xl md:text-5xl font-black text-white uppercase drop-shadow-xl mb-4">Catálogo de <span className="text-brand-gold">Refacciones</span></h1>
+          <h1 className="text-3xl md:text-5xl font-black text-white mb-4">Catálogo de <span className="text-brand-gold">Refacciones</span></h1>
           <p className="text-gray-400">Busca entre cientos de productos especializados para tu vehículo.</p>
         </div>
         
@@ -100,7 +100,7 @@ export default function Catalog() {
 
             {/* Ordenar Por */}
             <div className="mb-6">
-              <label htmlFor="ordenar" className="block text-brand-gold text-xs font-bold mb-3 uppercase tracking-widest">Ordenar Por</label>
+              <label htmlFor="ordenar" className="block text-brand-gold text-xs font-bold mb-3">Ordenar Por</label>
               <select id="ordenar" value={sortOrder} onChange={(e) => setSortOrder(e.target.value as SortOrder)} className="w-full bg-brand-black text-gray-300 p-3 border border-gray-800 outline-none cursor-pointer text-sm focus:border-brand-gold transition-colors">
                 <option value="default">Relevancia</option>
                 <option value="asc">Precio: Menor a Mayor</option>
@@ -189,18 +189,18 @@ export default function Catalog() {
                   <div key={item.id} className="bg-brand-card/90 backdrop-blur-sm rounded-sm overflow-hidden group cursor-pointer border border-gray-800 hover:border-brand-gold transition-all duration-300 shadow-md flex flex-col">
                     <div className="aspect-[4/3] overflow-hidden relative bg-brand-black">
                       <img src={item.img} alt={item.title} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                      <div className="absolute top-2 left-2 bg-brand-black border border-brand-gold text-brand-gold text-[9px] font-bold px-1.5 py-0.5 uppercase tracking-widest">
+                      <div className="absolute top-2 left-2 bg-brand-black border border-brand-gold text-brand-gold text-[9px] font-bold px-1.5 py-0.5">
                         {item.category}
                       </div>
                     </div>
                     <div className="p-3 flex flex-col flex-grow justify-between">
                       <div className="mb-3">
                         <h2 className="text-[11px] md:text-xs font-bold text-white leading-snug mb-1">{item.title}</h2>
-                        <p className="text-gray-500 text-[10px] uppercase">{item.brand} • {item.year}</p>
+                        <p className="text-gray-500 text-[10px]">{item.brand} • {item.year}</p>
                         <p className="text-brand-gold font-bold text-sm mt-2">{formatPrice(item.price)}</p>
                       </div>
-                      <a href={whatsappLink(`Me interesa: ${item.title} (${formatPrice(item.price)})`)} target="_blank" rel="noreferrer" className="w-full py-2 bg-brand-black border border-gray-700 text-gray-300 font-bold uppercase tracking-widest text-[9px] rounded-sm group-hover:border-brand-gold group-hover:text-brand-gold transition-colors flex justify-center items-center gap-1 mt-auto">
-                        Cotizar <span className="inline-block transition-transform duration-300 group-hover:translate-x-1 text-sm leading-none" aria-hidden="true">→</span>
+                      <a href={whatsappLink(`Me interesa: ${item.title} (${formatPrice(item.price)})`)} target="_blank" rel="noreferrer" className="w-full py-2 bg-brand-black border border-gray-700 text-gray-300 font-bold text-[9px] rounded-sm group-hover:border-brand-gold group-hover:text-brand-gold transition-colors flex justify-center items-center gap-1 mt-auto">
+                        Cotizar
                       </a>
                     </div>
                   </div>
