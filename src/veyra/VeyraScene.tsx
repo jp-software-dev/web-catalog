@@ -7,7 +7,7 @@ import './veyra.css'
 import { appearanceOptions, baseExterior, canUseHotspot, type AppearanceMode } from './appearance'
 
 type Phase = 'overview' | 'entering' | 'detail' | 'returning'
-const ROOT_IMAGE = '/media/exterior-polished.png'
+const ROOT_IMAGE = '/media/exterior-polished.webp'
 
 function Experience() {
   const [phase, setPhase] = useState<Phase>('overview')
@@ -125,7 +125,7 @@ function Experience() {
       image.onload = () => { image.decode().then(resolve, resolve) }
       image.onerror = reject
       image.src = source
-    }))).then(() => { if (!cancelled) setReady(true) }).catch(() => { if (!cancelled) setError('An image could not load. Reload to retry.') })
+    }))).then(() => { if (!cancelled) setReady(true) }).catch(() => { if (!cancelled) setError('No se pudo cargar una imagen. Recarga para reintentar.') })
     return () => { cancelled = true }
   }, [])
 
@@ -158,14 +158,14 @@ function Experience() {
 
   return <div className={`experience phase-${phase} ${reduced ? 'reduced' : ''}`} style={{ '--scene-width': typeof plane.width === 'number' ? `${plane.width}px` : undefined, '--scene-height': typeof plane.height === 'number' ? `${plane.height}px` : undefined } as CSSProperties} aria-busy={busy}>
     <header className="masthead">
-      <a className="wordmark" href="/" aria-label="Return to overview">VEYRA</a>
+      <a className="wordmark" href="/" aria-label="Volver a la vista general">VEYRA</a>
     </header>
 
-    <section ref={stage} className="stage" aria-label="Explore vehicle systems">
+    <section ref={stage} className="stage" aria-label="Explora los sistemas del auto">
       <div className="image-plane" style={{ ...plane, '--focus-x': `${current.anchor.x}%`, '--focus-y': `${current.anchor.y}%` } as CSSProperties}>
         <div className="media-envelope"><div className="exterior-envelope">
-        <div className="car-visual"><img className="car-image" src={ROOT_IMAGE} alt="Silver electric concept sedan in a studio" draggable={false}/><HoverVideo desired={!appearance && (hovered === 'drive' || hovered === 'battery') ? hovered : null} mode={phase} reduced={reduced} onNeutral={setNeutral}/><div className={`appearance-visual ${appearance && neutral && !appearanceClosing ? 'shown' : ''}`} aria-hidden="true"><img src={appearanceImage} alt="" draggable={false}/></div></div>
-        </div><div className={`detail-visual ${detailVisible ? 'shown' : ''}`}><img className="detail-image" src={current.image} alt={`Illustrative cutaway of the ${current.label.toLowerCase()}`} draggable={false}/></div>
+        <div className="car-visual"><img className="car-image" src={ROOT_IMAGE} alt="Sedán eléctrico conceptual plateado en un estudio" draggable={false}/><HoverVideo desired={!appearance && (hovered === 'drive' || hovered === 'battery') ? hovered : null} mode={phase} reduced={reduced} onNeutral={setNeutral}/><div className={`appearance-visual ${appearance && neutral && !appearanceClosing ? 'shown' : ''}`} aria-hidden="true"><img src={appearanceImage} alt="" draggable={false}/></div></div>
+        </div><div className={`detail-visual ${detailVisible ? 'shown' : ''}`}><img className="detail-image" src={current.image} alt={`Corte ilustrativo: ${current.label.toLowerCase()}`} draggable={false}/></div>
         </div>
 
         {phase === 'overview' && ready && hotspots.map(item => {
@@ -181,7 +181,7 @@ function Experience() {
               else { openAppearance(id); setAppearancePinned(true) }
             }} aria-expanded={appearance === id && !appearanceClosing} aria-controls={`appearance-${id}`} aria-label={item.label}>
               <span className="hotspot-ring">{appearance === id && appearancePinned ? <X size={14} strokeWidth={1.5}/> : <Plus size={14} strokeWidth={1.5}/>}</span>
-              <span className="hotspot-label">{id === 'paint' ? 'Paint' : 'Wheels'}</span>
+              <span className="hotspot-label">{id === 'paint' ? 'Pintura' : 'Rines'}</span>
             </button>
             {appearance === id && !appearanceClosing && <span className="menu-bridge" aria-hidden="true"/>}
             {appearance === id && !appearanceClosing && <AppearanceMenu mode={id} selected={optionId} loaded={loadedOptions} unavailable={failedOptions} waiting={!neutral} onSelect={chooseAppearance} onClose={() => closeAppearance()}/>}
@@ -196,40 +196,40 @@ function Experience() {
       </div>
 
       <div className={`intro ${phase !== 'overview' ? 'hide' : ''}`} aria-hidden={phase !== 'overview'}>
-        <h1>Electric, inside out.</h1><p className="intro-description"><span>Explore beneath the surface.</span><span>Select a point to begin.</span></p>
+        <h1>Eléctrico, por dentro.</h1><p className="intro-description"><span>Mira bajo la carrocería.</span><span>Elige un punto para empezar.</span></p>
       </div>
 
-      {phase !== 'overview' && <button ref={closeButton} className="back" onClick={returnToCar} disabled={busy} aria-label="Back to vehicle"><span>{phase === 'returning' ? 'Returning to vehicle' : 'Back to vehicle'}</span><kbd>Esc</kbd></button>}
+      {phase !== 'overview' && <button ref={closeButton} className="back" onClick={returnToCar} disabled={busy} aria-label="Volver al auto"><span>{phase === 'returning' ? 'Volviendo al auto' : 'Volver al auto'}</span><kbd>Esc</kbd></button>}
 
       <aside className={`detail-copy ${phase === 'detail' ? 'shown' : ''}`} aria-hidden={phase !== 'detail'}>
         <div className="detail-introduction">
-        <p className="eyebrow">{current.category}</p><h2>{current.title.split('\n').map(line => <span key={line}>{line}</span>)}</h2>
+        <h2>{current.title.split('\n').map(line => <span key={line}>{line}</span>)}</h2>
         <p className="system-description">{current.description}</p>
         </div>
         <div className="detail-components">
         <div className="part-list">{current.points.map((point, i) => <button key={point.label} tabIndex={phase === 'detail' ? 0 : -1} className={annotation === i ? 'selected' : ''} onClick={() => setAnnotation(annotation === i ? null : i)} aria-expanded={annotation === i}>
           <span className="part-row"><small>{String(i+1).padStart(2,'0')}</small>{point.label}<Plus size={14}/></span>{annotation === i && <span className="part-description">{point.text}</span>}
         </button>)}</div>
-        <div className="benefit"><span>For the driver</span><p>{current.benefit}</p></div>
+        <div className="benefit"><span>Para quien conduce</span><p>{current.benefit}</p></div>
         </div>
       </aside>
-      {(busy || !ready) && <div className="transition-status"><span className="small-dot"/>{!ready ? 'Preparing the views' : phase === 'returning' ? 'Returning to the exterior' : `Inside the ${current.label.toLowerCase()}`}</div>}
+      {(busy || !ready) && <div className="transition-status"><span className="small-dot"/>{!ready ? 'Preparando las vistas' : phase === 'returning' ? 'Volviendo al exterior' : `Por dentro: ${current.label.toLowerCase()}`}</div>}
     </section>
 
     <footer className="scene-footer">
-      <div className="feature-notes" aria-label="Ways to explore">
-        <div className="feature-note"><h3>Electric drive</h3><p>Lift the hood. Explore how the motor turns electricity into motion.</p></div>
-        <div className="feature-note"><h3>Battery architecture</h3><p>Look beneath the body. Discover the energy stored under the cabin.</p></div>
-        <div className="feature-note"><h3>Body finishes</h3><p>Five colours. From studio silver to a vivid electric green.</p></div>
-        <div className="feature-note"><h3>Wheel designs</h3><p>Three expressions. Compare multi-spoke, aero and forged wheels.</p></div>
+      <div className="feature-notes" aria-label="Formas de explorar">
+        <div className="feature-note"><h3>Motor eléctrico</h3><p>Abre el cofre y mira cómo el motor convierte la electricidad en movimiento.</p></div>
+        <div className="feature-note"><h3>Batería</h3><p>Mira bajo la carrocería y descubre la energía guardada bajo la cabina.</p></div>
+        <div className="feature-note"><h3>Pintura</h3><p>Cinco colores, del plata estudio al verde eléctrico.</p></div>
+        <div className="feature-note"><h3>Rines</h3><p>Tres diseños: multirrayos, aerodinámico y forjado.</p></div>
       </div>
     </footer>
-    <p className="sr-only" role="status" aria-live="polite">{busy ? `${phase === 'entering' ? 'Opening' : 'Closing'} ${current.label}` : phase === 'detail' ? `${current.label} view. Press Escape to return.` : 'Vehicle overview. Choose a system.'}</p>
-    {error && <div className="error-message" role="alert">{error}<button onClick={() => setError('')} aria-label="Dismiss message"><X size={16}/></button></div>}
+    <p className="sr-only" role="status" aria-live="polite">{busy ? `${phase === 'entering' ? 'Abriendo' : 'Cerrando'}: ${current.label}` : phase === 'detail' ? `Vista de ${current.label.toLowerCase()}. Presiona Escape para volver.` : 'Vista general del auto. Elige un sistema.'}</p>
+    {error && <div className="error-message" role="alert">{error}<button onClick={() => setError('')} aria-label="Cerrar mensaje"><X size={16}/></button></div>}
   </div>
 }
 
 /** Escena VEYRA (MIT, Amir Mušić). Los estilos quedan limitados a este contenedor. */
 export default function VeyraScene() {
-  return <div className="veyra" lang="en"><Experience /></div>
+  return <div className="veyra"><Experience /></div>
 }

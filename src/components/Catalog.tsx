@@ -186,7 +186,7 @@ export default function Catalog() {
             ) : (
               <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
                 {filteredVehicles.map((item) => (
-                  <div key={item.id} className="bg-brand-card/90 backdrop-blur-sm rounded-sm overflow-hidden group cursor-pointer border border-gray-800 hover:border-brand-gold transition-all duration-300 shadow-md flex flex-col">
+                  <div key={item.id} className="bg-brand-card rounded-sm overflow-hidden group cursor-pointer border border-gray-800 hover:border-brand-gold transition-colors duration-300 shadow-md flex flex-col">
                     <div className="aspect-[4/3] overflow-hidden relative bg-brand-black">
                       <img src={item.img} alt={item.title} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                       <div className="absolute top-2 left-2 bg-brand-black border border-brand-gold text-brand-gold text-[9px] font-bold px-1.5 py-0.5">
