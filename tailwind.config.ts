@@ -9,15 +9,15 @@ export default {
     extend: {
       colors: {
         brand: {
-          gold: '#ff4d4d',   // Rojo de acción (acento)
-          goldlight: '#ff7a7a', // Rojo claro para hovers
-          dark: '#141518',   // Grafito (fondo)
-          black: '#0c0d0f',  // Grafito profundo (barra y contrastes)
-          card: '#1d1f23',   // Panel para tarjetas
+          gold: '#edff39',   // Amarillo de la escena 3D (acento)
+          goldlight: '#f3ff86', // Amarillo claro para hovers
+          dark: '#1e3242',   // Azul estudio profundo (fondo)
+          black: '#162633',  // Azul noche (barra y contrastes)
+          card: '#294256',   // Panel para tarjetas
           text: '#ffffff'    // Blanco
         },
-        // Grises neutros para textos secundarios y líneas
-        gray: { 200: '#e8e8ea', 300: '#d4d4d8', 400: '#b4b4bb', 500: '#96969f', 700: '#4a4c54', 800: '#303238', 900: '#232529' },
+        // Grises azulados para textos secundarios y líneas
+        gray: { 200: '#eef4f7', 300: '#e1eaf0', 400: '#c2d2de', 500: '#a3b9c9', 700: '#54758c', 800: '#3b586e', 900: '#2c465a' },
       },
       fontFamily: {
         sans: ['Space Grotesk', 'system-ui', 'sans-serif'],
